@@ -29,7 +29,7 @@ welcome.
 ## Install
 
 ```sh
-omarchy plugin add https://github.com/interslice-systems/lofi --enable
+omarchy plugin add https://github.com/chris-biagini/lofi --enable
 ```
 
 That clones the repo into `~/.config/omarchy/plugins/interslice.lofi` and
@@ -79,7 +79,7 @@ o.bind("SUPER + CTRL + G", "Lofi Girl streams", "omarchy-shell shell toggle inte
 ## With a MacroPad
 
 On a desk that also runs
-[interslice-systems/macropad](https://github.com/interslice-systems/macropad)
+[chris-biagini/macropad](https://github.com/chris-biagini/macropad)
 (an Adafruit MacroPad RP2040 as a preset radio for this player), the list
 grows a **MacroPad** section under the stations:
 

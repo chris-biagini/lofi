@@ -49,7 +49,7 @@ BarWidget {
 
   // ---- MacroPad section ---------------------------------------------------
   // Shown only on a desk that runs the macropad daemon
-  // (github.com/interslice-systems/macropad). Its `macropad status` says what
+  // (github.com/chris-biagini/macropad). Its `macropad status` says what
   // each of the pad's twelve blank keys holds, which is what this section
   // draws as a legend, plus a picker for the pad's screen.
   //
